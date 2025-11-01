@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Disaster Alert Prioritization</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>🌍 Disaster Alert Prioritization Framework</h1>
+
+  <div class="container">
+    <div class="input-section">
+      <input type="text" id="type" placeholder="Disaster Type (e.g. Flood)" />
+      <input type="number" id="severity" placeholder="Severity (1-10)" />
+      <input type="number" id="population_density" placeholder="Population Density (1-10)" />
+      <input type="number" id="urgency" placeholder="Urgency (1-10)" />
+      <button id="add-alert">Add Alert</button>
+      <button id="prioritize-alerts">Prioritize</button>
+    </div>
+
+    <div class="lists">
+      <div>
+        <h2>🧾 Entered Alerts</h2>
+        <ul id="alert-list"></ul>
+      </div>
+
+      <div>
+        <h2>🚨 Prioritized Alerts</h2>
+        <ul id="priority-list"></ul>
+      </div>
+    </div>
+  </div>
+
+  <footer>Built with ❤️ using HTML, CSS & JS</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
